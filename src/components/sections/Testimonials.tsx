@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { Container, Button } from "@/components/ui";
 import { RevealOnScroll } from "@/components/animations";
 import { TESTIMONIALS } from "@/content/testimonials";
@@ -80,6 +81,20 @@ export function Testimonials() {
               <cite className="not-italic lg-cinzel text-micro text-lg-pearl-dim">
                 {testimonial.author}
               </cite>
+
+              {/* Screenshot da avaliação Google */}
+              {testimonial.image && (
+                <div className="mt-xl mx-auto max-w-sm rounded-lg-lg overflow-hidden shadow-lg border border-lg-graphite/30">
+                  <Image
+                    src={testimonial.image}
+                    alt={`Avaliação Google de ${testimonial.author}`}
+                    width={400}
+                    height={300}
+                    sizes="(max-width: 640px) 90vw, 400px"
+                    className="w-full h-auto"
+                  />
+                </div>
+              )}
             </motion.div>
           </AnimatePresence>
 
