@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { Container, Button } from "@/components/ui";
-import { RevealOnScroll, ImageHover } from "@/components/animations";
+import { RevealOnScroll } from "@/components/animations";
 
 /* ── Galeria (preview na home) — PROMPT_MESTRE §4.1.7 ──
    8-12 imagens em masonry/grid. Botão "Ver galeria completa" → /galeria.
@@ -24,7 +24,7 @@ export function GalleryPreview() {
     <section
       id="galeria"
       aria-labelledby="gallery-heading"
-      className="lg-section bg-lg-noir"
+      className="lg-section-light"
     >
       <Container>
         {/* Cabeçalho */}
@@ -34,7 +34,7 @@ export function GalleryPreview() {
           </span>
           <h2
             id="gallery-heading"
-            className="font-display italic text-h2 text-lg-pearl"
+            className="font-display italic text-h2 text-lg-noir"
           >
             O que nosso trabalho fala por nós.
           </h2>
@@ -44,23 +44,23 @@ export function GalleryPreview() {
         <div className="columns-2 md:columns-3 lg:columns-4 gap-md space-y-md">
           {GALLERY_IMAGES.map((img, i) => (
             <RevealOnScroll key={img.src} delay={i * 60}>
-              <ImageHover className="rounded-lg-lg bg-lg-onyx break-inside-avoid mb-md">
+              <div className="rounded-lg-lg break-inside-avoid mb-md shadow-lg-md overflow-hidden group">
                 <Image
                   src={img.src}
                   alt={img.alt}
                   width={600}
                   height={i % 3 === 0 ? 800 : i % 3 === 1 ? 600 : 700}
                   sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
-                  className="w-full h-auto object-cover rounded-lg-lg"
+                  className="w-full h-auto object-cover transition-transform duration-[800ms] ease-out-expo group-hover:scale-[1.04]"
                 />
-              </ImageHover>
+              </div>
             </RevealOnScroll>
           ))}
         </div>
 
         {/* CTA */}
         <RevealOnScroll className="text-center mt-3xl">
-          <Button variant="secondary" href="/galeria">
+          <Button variant="secondary" href="/galeria" className="!text-lg-noir !border-lg-noir hover:!text-lg-bordeaux hover:!border-lg-bordeaux">
             Ver galeria completa
           </Button>
         </RevealOnScroll>

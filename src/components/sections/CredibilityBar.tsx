@@ -14,7 +14,7 @@ export function CredibilityBar() {
   return (
     <section
       aria-label="Diferenciais do Le Glamour"
-      className="border-y border-lg-graphite/50 bg-lg-noir"
+      className="border-y border-lg-bordeaux/20 bg-lg-pearl"
     >
       <Container>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-0 py-lg sm:py-xl">
@@ -26,7 +26,7 @@ export function CredibilityBar() {
                   className="hidden sm:block w-px h-4 bg-lg-bordeaux mx-8"
                 />
               )}
-              <span className="lg-cinzel text-micro text-lg-pearl-dim">
+              <span className="lg-cinzel text-micro text-lg-noir">
                 {text}
               </span>
             </div>

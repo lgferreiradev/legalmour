@@ -51,7 +51,7 @@ export default function ServicosPage() {
         breadcrumbs={breadcrumbs}
       />
 
-      <section className="lg-section bg-lg-onyx">
+      <section className="lg-section-light">
         <Container>
           <div className="grid gap-lg md:grid-cols-2 lg:grid-cols-3">
             {SERVICES.map((service) => {
@@ -60,25 +60,25 @@ export default function ServicosPage() {
                 <Link
                   key={service.slug}
                   href={`/servicos/${service.slug}`}
-                  className="group bg-lg-noir border border-lg-graphite rounded-lg-lg p-xl flex flex-col gap-md transition-all duration-base hover:border-lg-bordeaux-glow hover:-translate-y-0.5 hover:shadow-lg-md"
+                  className="group bg-white border border-lg-pearl-dim/50 rounded-lg-lg p-xl flex flex-col gap-md transition-all duration-base hover:border-lg-bordeaux/30 hover:-translate-y-0.5 hover:shadow-lg-md"
                 >
                   {Icon && (
                     <Icon
                       size={32}
                       strokeWidth={1.5}
-                      className="text-lg-bordeaux-glow transition-colors duration-base group-hover:text-lg-pearl"
+                      className="text-lg-bordeaux transition-colors duration-base group-hover:text-lg-bordeaux-glow"
                     />
                   )}
 
-                  <h2 className="font-display text-h3 text-lg-pearl">
+                  <h2 className="font-display text-h3 text-lg-noir">
                     {service.title}
                   </h2>
 
-                  <p className="font-body text-body text-lg-pearl-dim leading-relaxed flex-1">
+                  <p className="font-body text-body text-lg-graphite leading-relaxed flex-1">
                     {service.shortDescription}
                   </p>
 
-                  <span className="inline-flex items-center gap-xs font-body text-small text-lg-bordeaux-glow group-hover:gap-sm transition-all duration-base">
+                  <span className="inline-flex items-center gap-xs font-body text-small text-lg-bordeaux group-hover:gap-sm transition-all duration-base">
                     Saiba mais
                     <ArrowRight size={16} strokeWidth={1.5} />
                   </span>

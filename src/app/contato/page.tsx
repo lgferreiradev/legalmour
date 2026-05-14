@@ -33,7 +33,7 @@ export default function ContatoPage() {
       />
 
       {/* Canais de contato */}
-      <section className="lg-section bg-lg-onyx">
+      <section className="lg-section-light">
         <Container>
           <div className="max-w-3xl mx-auto">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-xl">
@@ -42,34 +42,34 @@ export default function ContatoPage() {
                 href={getWhatsAppLink("default")}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group block bg-lg-noir border border-lg-graphite rounded-lg-lg p-xl text-center hover:border-[rgba(139,26,43,0.3)] hover:-translate-y-1 hover:shadow-lg-lg transition-all duration-slow ease-out-expo"
+                className="group block bg-white border border-lg-pearl-dim/50 rounded-lg-lg p-xl text-center hover:border-lg-bordeaux/30 hover:-translate-y-1 hover:shadow-lg-lg transition-all duration-slow ease-out-expo"
               >
                 <div className="inline-flex items-center justify-center w-12 h-12 rounded-lg-full bg-lg-bordeaux/10 text-lg-bordeaux mb-md group-hover:bg-lg-bordeaux group-hover:text-lg-pearl transition-all duration-base">
                   <MessageCircle size={24} strokeWidth={1.5} />
                 </div>
-                <h2 className="font-display text-h4 text-lg-pearl mb-xs">WhatsApp</h2>
-                <p className="font-body text-small text-lg-pearl-dim">{BUSINESS.phone.display}</p>
+                <h2 className="font-display text-h4 text-lg-noir mb-xs">WhatsApp</h2>
+                <p className="font-body text-small text-lg-graphite">{BUSINESS.phone.display}</p>
               </a>
 
               {/* Telefone */}
               <a
                 href={BUSINESS.phone.tel}
-                className="group block bg-lg-noir border border-lg-graphite rounded-lg-lg p-xl text-center hover:border-[rgba(139,26,43,0.3)] hover:-translate-y-1 hover:shadow-lg-lg transition-all duration-slow ease-out-expo"
+                className="group block bg-white border border-lg-pearl-dim/50 rounded-lg-lg p-xl text-center hover:border-lg-bordeaux/30 hover:-translate-y-1 hover:shadow-lg-lg transition-all duration-slow ease-out-expo"
               >
                 <div className="inline-flex items-center justify-center w-12 h-12 rounded-lg-full bg-lg-bordeaux/10 text-lg-bordeaux mb-md group-hover:bg-lg-bordeaux group-hover:text-lg-pearl transition-all duration-base">
                   <Phone size={24} strokeWidth={1.5} />
                 </div>
-                <h2 className="font-display text-h4 text-lg-pearl mb-xs">Telefone</h2>
-                <p className="font-body text-small text-lg-pearl-dim">{BUSINESS.phone.display}</p>
+                <h2 className="font-display text-h4 text-lg-noir mb-xs">Telefone</h2>
+                <p className="font-body text-small text-lg-graphite">{BUSINESS.phone.display}</p>
               </a>
 
               {/* Endereço */}
-              <div className="bg-lg-noir border border-lg-graphite rounded-lg-lg p-xl text-center">
+              <div className="bg-white border border-lg-pearl-dim/50 rounded-lg-lg p-xl text-center">
                 <div className="inline-flex items-center justify-center w-12 h-12 rounded-lg-full bg-lg-bordeaux/10 text-lg-bordeaux mb-md">
                   <MapPin size={24} strokeWidth={1.5} />
                 </div>
-                <h2 className="font-display text-h4 text-lg-pearl mb-xs">Endereço</h2>
-                <address className="not-italic font-body text-small text-lg-pearl-dim leading-relaxed">
+                <h2 className="font-display text-h4 text-lg-noir mb-xs">Endereço</h2>
+                <address className="not-italic font-body text-small text-lg-graphite leading-relaxed">
                   {BUSINESS.address.street}<br />
                   {BUSINESS.address.neighborhood}<br />
                   {BUSINESS.address.city} — {BUSINESS.address.state}

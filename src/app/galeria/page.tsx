@@ -48,13 +48,13 @@ export default function GaleriaPage() {
         breadcrumbs={[{ label: "Galeria", href: "/galeria" }]}
       />
 
-      <section className="lg-section bg-lg-onyx">
+      <section className="lg-section-light">
         <Container>
           <div className="columns-2 md:columns-3 lg:columns-4 gap-md space-y-md">
             {IMAGES.map((img) => (
               <div
                 key={img.src}
-                className="break-inside-avoid mb-md group relative overflow-hidden rounded-lg-lg bg-lg-noir"
+                className="break-inside-avoid mb-md group relative overflow-hidden rounded-lg-lg bg-lg-pearl-dim shadow-lg-md"
               >
                 <Image
                   src={img.src}

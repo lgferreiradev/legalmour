@@ -42,10 +42,10 @@ export default function ColoracaoMechasPage() {
         ]}
       />
 
-      <section className="lg-section bg-lg-onyx">
+      <section className="lg-section-light">
         <Container>
           <div className="max-w-3xl mx-auto">
-            <div className="font-body text-body-lg text-lg-pearl-dim leading-relaxed space-y-xl">
+            <div className="font-body text-body-lg text-lg-graphite leading-relaxed space-y-xl">
               <p>
                 Cor no cabelo funciona como moldura. Se a moldura compete com o quadro, o resultado perde
                 harmonia. No Le Glamour Studio Hair, em Uberaba, cada coloração parte de uma leitura do
@@ -62,7 +62,7 @@ export default function ColoracaoMechasPage() {
                 comprimento com transição suave, sem marcação na raiz.
               </p>
 
-              <h2 className="font-display italic text-h3 text-lg-pearl">
+              <h2 className="font-display italic text-h3 text-lg-noir">
                 Mechas e balayage
               </h2>
 
@@ -88,7 +88,7 @@ export default function ColoracaoMechasPage() {
                 médios, onde o comprimento permite a transição gradual.
               </p>
 
-              <h2 className="font-display italic text-h3 text-lg-pearl">
+              <h2 className="font-display italic text-h3 text-lg-noir">
                 Proteção da fibra capilar
               </h2>
 
@@ -114,7 +114,7 @@ export default function ColoracaoMechasPage() {
                 acompanha o trabalho feito no salão.
               </p>
 
-              <h2 className="font-display italic text-h3 text-lg-pearl">
+              <h2 className="font-display italic text-h3 text-lg-noir">
                 Coloração e cobertura de brancos
               </h2>
 

@@ -1,6 +1,5 @@
-import Image from "next/image";
 import Link from "next/link";
-import { Container } from "@/components/ui";
+import { Container, PlaceholderImage } from "@/components/ui";
 import { InternalHero } from "@/components/sections/InternalHero";
 import { JsonLd } from "@/components/seo";
 import { buildBreadcrumbSchema } from "@/lib/schema";
@@ -28,7 +27,7 @@ export default function EquipePage() {
         breadcrumbs={[{ label: "Equipe", href: "/equipe" }]}
       />
 
-      <section className="lg-section bg-lg-onyx">
+      <section className="lg-section-light">
         <Container>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-2xl">
             {TEAM.map((member) => (
@@ -37,27 +36,21 @@ export default function EquipePage() {
                 href={`/equipe/${member.slug}`}
                 className="group block"
               >
-                <article className="grid grid-cols-1 sm:grid-cols-[200px_1fr] gap-xl items-start bg-lg-noir border border-lg-graphite rounded-lg-lg p-xl hover:border-[rgba(139,26,43,0.3)] hover:-translate-y-1 hover:shadow-lg-lg transition-all duration-slow ease-out-expo relative overflow-hidden">
-                  {/* Foto */}
-                  <div className="relative aspect-[3/4] rounded-lg-lg overflow-hidden bg-lg-onyx">
-                    <Image
-                      src={member.image}
-                      alt={`${member.name} — ${member.role}`}
-                      fill
-                      sizes="200px"
-                      className="object-cover transition-transform duration-[800ms] ease-out-expo group-hover:scale-[1.04]"
-                    />
+                <article className="grid grid-cols-1 sm:grid-cols-[200px_1fr] gap-xl items-start bg-white border border-lg-pearl-dim/50 rounded-lg-lg p-xl hover:border-lg-bordeaux/30 hover:-translate-y-1 hover:shadow-lg-lg transition-all duration-slow ease-out-expo relative overflow-hidden">
+                  {/* Foto — mockup placeholder */}
+                  <div className="relative aspect-[3/4] rounded-lg-lg overflow-hidden">
+                    <PlaceholderImage name={member.name} role={member.role} />
                   </div>
 
                   {/* Info */}
                   <div className="space-y-xs">
-                    <h2 className="font-display text-h3 text-lg-pearl group-hover:text-lg-bordeaux-glow transition-colors duration-base">
+                    <h2 className="font-display text-h3 text-lg-noir group-hover:text-lg-bordeaux transition-colors duration-base">
                       {member.name}
                     </h2>
                     <p className="lg-cinzel text-micro text-lg-bordeaux">
                       {member.role}
                     </p>
-                    <p className="font-body text-small text-lg-pearl-dim leading-relaxed mt-md">
+                    <p className="font-body text-small text-lg-graphite leading-relaxed mt-md">
                       {member.description.slice(0, 200)}...
                     </p>
                     <span className="inline-flex items-center gap-1 font-title text-micro uppercase tracking-[0.12em] text-lg-bordeaux group-hover:text-lg-bordeaux-glow transition-colors duration-base mt-md">

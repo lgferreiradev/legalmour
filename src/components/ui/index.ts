@@ -15,3 +15,7 @@ export type { DividerProps } from "./Divider";
 
 export { Container } from "./Container";
 export type { ContainerProps } from "./Container";
+
+export { SectionDivider } from "./SectionDivider";
+
+export { PlaceholderImage } from "./PlaceholderImage";

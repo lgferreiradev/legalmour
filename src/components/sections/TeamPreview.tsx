@@ -1,8 +1,7 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
-import { Container } from "@/components/ui";
+import { Container, PlaceholderImage } from "@/components/ui";
 import { RevealOnScroll, ImageHover } from "@/components/animations";
 import { TEAM } from "@/content/team";
 import { ArrowRight } from "lucide-react";
@@ -17,7 +16,7 @@ export function TeamPreview() {
     <section
       id="equipe"
       aria-labelledby="team-heading"
-      className="lg-section lg-brushed"
+      className="lg-section-light"
     >
       <Container>
         {/* Cabeçalho */}
@@ -27,7 +26,7 @@ export function TeamPreview() {
           </span>
           <h2
             id="team-heading"
-            className="font-display italic text-h2 text-lg-pearl"
+            className="font-display italic text-h2 text-lg-noir"
           >
             Quem cuida de você no Le Glamour.
           </h2>
@@ -42,29 +41,23 @@ export function TeamPreview() {
                 className="group block"
               >
                 <article className="space-y-md">
-                  {/* Foto 3:4 */}
+                  {/* Foto 3:4 — mockup placeholder */}
                   <ImageHover
                     aspectRatio="3/4"
-                    className="rounded-lg-lg bg-lg-onyx"
+                    className="rounded-lg-lg overflow-hidden shadow-lg-md"
                   >
-                    <Image
-                      src={member.image}
-                      alt={`${member.name} — ${member.role}`}
-                      fill
-                      sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 25vw"
-                      className="object-cover"
-                    />
+                    <PlaceholderImage name={member.name} role={member.role} />
                   </ImageHover>
 
                   {/* Info */}
                   <div className="space-y-xs">
-                    <h3 className="font-display text-h4 text-lg-pearl group-hover:text-lg-bordeaux-glow transition-colors duration-base">
+                    <h3 className="font-display text-h4 text-lg-noir group-hover:text-lg-bordeaux transition-colors duration-base">
                       {member.name}
                     </h3>
-                    <p className="lg-cinzel text-micro text-lg-pearl-dim">
+                    <p className="lg-cinzel text-micro text-lg-silver">
                       {member.role}
                     </p>
-                    <p className="font-body text-small text-lg-silver line-clamp-2">
+                    <p className="font-body text-small text-lg-graphite line-clamp-2">
                       {member.description.slice(0, 120)}...
                     </p>
                     <span className="inline-flex items-center gap-1 font-title text-micro uppercase tracking-[0.12em] text-lg-bordeaux group-hover:text-lg-bordeaux-glow transition-colors duration-base">

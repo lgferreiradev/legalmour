@@ -23,7 +23,7 @@ export function FAQ() {
     <section
       id="faq"
       aria-labelledby="faq-heading"
-      className="lg-section bg-lg-noir"
+      className="lg-section-light"
     >
       <Container>
         <RevealOnScroll className="text-center mb-3xl">
@@ -32,7 +32,7 @@ export function FAQ() {
           </span>
           <h2
             id="faq-heading"
-            className="font-display italic text-h2 text-lg-pearl"
+            className="font-display italic text-h2 text-lg-noir"
           >
             O que você precisa saber.
           </h2>
@@ -46,7 +46,7 @@ export function FAQ() {
 
             return (
               <RevealOnScroll key={index} delay={index * 40}>
-                <div className="border-b border-lg-graphite/50">
+                <div className="border-b border-lg-silver/30">
                   {/* Trigger */}
                   <button
                     id={triggerId}
@@ -57,10 +57,10 @@ export function FAQ() {
                     className="
                       w-full flex items-center justify-between
                       py-xl text-left
-                      font-body text-body-lg text-lg-pearl
-                      hover:text-lg-bordeaux-glow
+                      font-body text-body-lg text-lg-noir
+                      hover:text-lg-bordeaux
                       transition-colors duration-base
-                      focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lg-bordeaux-glow focus-visible:ring-offset-2 focus-visible:ring-offset-lg-noir
+                      focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lg-bordeaux-glow focus-visible:ring-offset-2 focus-visible:ring-offset-lg-pearl
                     "
                   >
                     <span className="pr-md">{faq.question}</span>
@@ -68,7 +68,7 @@ export function FAQ() {
                       size={20}
                       strokeWidth={1.5}
                       className={cn(
-                        "flex-shrink-0 text-lg-pearl-dim transition-transform duration-base ease-out-expo",
+                        "flex-shrink-0 text-lg-silver transition-transform duration-base ease-out-expo",
                         isOpen && "rotate-180"
                       )}
                     />
@@ -90,7 +90,7 @@ export function FAQ() {
                         }}
                         className="overflow-hidden"
                       >
-                        <p className="pb-xl font-body text-body text-lg-pearl-dim leading-relaxed max-w-2xl">
+                        <p className="pb-xl font-body text-body text-lg-graphite leading-relaxed max-w-2xl">
                           {faq.answer}
                         </p>
                       </motion.div>

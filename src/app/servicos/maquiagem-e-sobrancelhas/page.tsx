@@ -42,10 +42,10 @@ export default function MaquiagemSobrancelhasPage() {
         ]}
       />
 
-      <section className="lg-section bg-lg-onyx">
+      <section className="lg-section-light">
         <Container>
           <div className="max-w-3xl mx-auto">
-            <div className="font-body text-body-lg text-lg-pearl-dim leading-relaxed space-y-xl">
+            <div className="font-body text-body-lg text-lg-graphite leading-relaxed space-y-xl">
               <p>
                 Maquiagem resolve um problema de luz. O rosto tem volumes, sombras e planos — e a
                 maquiagem redistribui a forma como a luz incide sobre cada um deles. Iluminar o arco
@@ -62,7 +62,7 @@ export default function MaquiagemSobrancelhasPage() {
                 uniforme, média para manchas isoladas, alta para eventos com fotografia.
               </p>
 
-              <h2 className="font-display italic text-h3 text-lg-pearl">
+              <h2 className="font-display italic text-h3 text-lg-noir">
                 Maquiagem para eventos
               </h2>
 
@@ -82,7 +82,7 @@ export default function MaquiagemSobrancelhasPage() {
                 antes de qualquer pincel tocar o rosto.
               </p>
 
-              <h2 className="font-display italic text-h3 text-lg-pearl">
+              <h2 className="font-display italic text-h3 text-lg-noir">
                 Maquiagem para o dia a dia
               </h2>
 
@@ -101,7 +101,7 @@ export default function MaquiagemSobrancelhasPage() {
                 de memória.
               </p>
 
-              <h2 className="font-display italic text-h3 text-lg-pearl">
+              <h2 className="font-display italic text-h3 text-lg-noir">
                 Design de sobrancelhas
               </h2>
 

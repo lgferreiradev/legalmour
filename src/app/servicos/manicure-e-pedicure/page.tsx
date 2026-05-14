@@ -42,10 +42,10 @@ export default function ManicurePedicurePage() {
         ]}
       />
 
-      <section className="lg-section bg-lg-onyx">
+      <section className="lg-section-light">
         <Container>
           <div className="max-w-3xl mx-auto">
-            <div className="font-body text-body-lg text-lg-pearl-dim leading-relaxed space-y-xl">
+            <div className="font-body text-body-lg text-lg-graphite leading-relaxed space-y-xl">
               <p>
                 Mãos falam antes da voz. Cumprimentam, gesticulam, seguram a xícara de café na reunião.
                 Os pés sustentam o corpo inteiro e, mesmo escondidos na maior parte do dia, cobram
@@ -61,7 +61,7 @@ export default function ManicurePedicurePage() {
                 É obrigação. Mas o fato de que muitos salões o ignoram torna necessário afirmá-lo.
               </p>
 
-              <h2 className="font-display italic text-h3 text-lg-pearl">
+              <h2 className="font-display italic text-h3 text-lg-noir">
                 Esmaltação tradicional
               </h2>
 
@@ -81,7 +81,7 @@ export default function ManicurePedicurePage() {
                 crescem a partir de uma matriz protegida.
               </p>
 
-              <h2 className="font-display italic text-h3 text-lg-pearl">
+              <h2 className="font-display italic text-h3 text-lg-noir">
                 Alongamento em fibra de vidro e gel
               </h2>
 
@@ -105,7 +105,7 @@ export default function ManicurePedicurePage() {
                 Sem manutenção regular, o peso do alongamento pode deslocar e comprometer a unha natural.
               </p>
 
-              <h2 className="font-display italic text-h3 text-lg-pearl">
+              <h2 className="font-display italic text-h3 text-lg-noir">
                 Pedicure e cuidados com os pés
               </h2>
 
@@ -124,7 +124,7 @@ export default function ManicurePedicurePage() {
                 que exigem especialista.
               </p>
 
-              <h2 className="font-display italic text-h3 text-lg-pearl">
+              <h2 className="font-display italic text-h3 text-lg-noir">
                 Spa de mãos e pés
               </h2>
 

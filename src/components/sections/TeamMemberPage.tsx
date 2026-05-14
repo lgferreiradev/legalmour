@@ -1,8 +1,7 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
-import { Container, Button, Badge } from "@/components/ui";
+import { Container, Button, Badge, PlaceholderImage } from "@/components/ui";
 import { RevealOnScroll, ImageHover } from "@/components/animations";
 import { type TeamMember } from "@/content/team";
 import { getWhatsAppLink } from "@/content/business";
@@ -18,20 +17,13 @@ interface TeamMemberPageProps {
 
 export function TeamMemberPageContent({ member, relatedMembers }: TeamMemberPageProps) {
   return (
-    <section className="lg-section bg-lg-onyx">
+    <section className="lg-section-light">
       <Container>
         <div className="grid grid-cols-1 lg:grid-cols-[400px_1fr] gap-3xl items-start">
-          {/* Foto */}
+          {/* Foto — mockup placeholder */}
           <RevealOnScroll>
-            <ImageHover aspectRatio="3/4" className="rounded-lg-lg bg-lg-noir sticky top-24">
-              <Image
-                src={member.image}
-                alt={`${member.name} — ${member.role}`}
-                fill
-                sizes="(max-width: 1024px) 100vw, 400px"
-                className="object-cover"
-                priority
-              />
+            <ImageHover aspectRatio="3/4" className="rounded-lg-lg overflow-hidden shadow-lg-lg sticky top-24">
+              <PlaceholderImage name={member.name} role={member.role} />
             </ImageHover>
           </RevealOnScroll>
 
@@ -41,7 +33,7 @@ export function TeamMemberPageContent({ member, relatedMembers }: TeamMemberPage
               {/* Especialidades */}
               <div className="flex flex-wrap gap-xs mb-lg">
                 {member.specialties.map((s) => (
-                  <Badge key={s}>{s}</Badge>
+                  <Badge key={s} className="!text-lg-bordeaux !border-lg-bordeaux">{s}</Badge>
                 ))}
               </div>
 
@@ -50,7 +42,7 @@ export function TeamMemberPageContent({ member, relatedMembers }: TeamMemberPage
               </h2>
 
               {/* Bio completa */}
-              <div className="font-body text-body-lg text-lg-pearl-dim leading-relaxed space-y-md mt-xl">
+              <div className="font-body text-body-lg text-lg-graphite leading-relaxed space-y-md mt-xl">
                 <p>{member.description}</p>
               </div>
 
@@ -73,25 +65,19 @@ export function TeamMemberPageContent({ member, relatedMembers }: TeamMemberPage
         {/* Profissionais relacionados */}
         {relatedMembers.length > 0 && (
           <div className="mt-4xl">
-            <h3 className="font-display italic text-h3 text-lg-pearl mb-xl">
+            <h3 className="font-display italic text-h3 text-lg-noir mb-xl">
               Conheça também
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-lg">
               {relatedMembers.map((m) => (
                 <Link key={m.slug} href={`/equipe/${m.slug}`} className="group block">
-                  <div className="relative aspect-[3/4] rounded-lg-lg overflow-hidden bg-lg-noir mb-md">
-                    <Image
-                      src={m.image}
-                      alt={`${m.name} — ${m.role}`}
-                      fill
-                      sizes="(max-width: 640px) 100vw, 33vw"
-                      className="object-cover transition-transform duration-[800ms] ease-out-expo group-hover:scale-[1.04]"
-                    />
+                  <div className="relative aspect-[3/4] rounded-lg-lg overflow-hidden shadow-lg-md mb-md">
+                    <PlaceholderImage name={m.name} role={m.role} />
                   </div>
-                  <h4 className="font-display text-h4 text-lg-pearl group-hover:text-lg-bordeaux-glow transition-colors duration-base">
+                  <h4 className="font-display text-h4 text-lg-noir group-hover:text-lg-bordeaux transition-colors duration-base">
                     {m.name}
                   </h4>
-                  <p className="lg-cinzel text-micro text-lg-pearl-dim">{m.role}</p>
+                  <p className="lg-cinzel text-micro text-lg-silver">{m.role}</p>
                 </Link>
               ))}
             </div>

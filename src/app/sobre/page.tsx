@@ -28,9 +28,9 @@ export default function SobrePage() {
         breadcrumbs={breadcrumbs}
       />
 
-      <section className="lg-section bg-lg-onyx">
+      <section className="lg-section-light">
         <Container>
-          <div className="max-w-3xl mx-auto space-y-xl font-body text-body-lg text-lg-pearl-dim leading-relaxed">
+          <div className="max-w-3xl mx-auto space-y-xl font-body text-body-lg text-lg-graphite leading-relaxed">
             <p>
               O Le Glamour Studio Hair nasceu da convicção de que cuidar do cabelo é um ato de leitura —
               antes de qualquer tesoura ou pincel, é preciso entender o fio, o rosto, a rotina e o desejo
@@ -63,7 +63,7 @@ export default function SobrePage() {
               mais avançado na área e o que faz sentido prático para cada pessoa que define a atuação do salão.
             </p>
 
-            <h2 className="font-display italic text-h3 text-lg-pearl mt-2xl">
+            <h2 className="font-display italic text-h3 text-lg-noir mt-2xl">
               O que oferecemos
             </h2>
 
@@ -88,7 +88,7 @@ export default function SobrePage() {
               a integridade do fio em cada aplicação.
             </p>
 
-            <h2 className="font-display italic text-h3 text-lg-pearl mt-2xl">
+            <h2 className="font-display italic text-h3 text-lg-noir mt-2xl">
               Um espaço pensado para o cuidado
             </h2>
 
@@ -120,12 +120,12 @@ export default function SobrePage() {
             <Divider spacing="md" />
 
             <div className="text-center">
-              <p className="font-display italic text-h3 text-lg-pearl mb-xl">
+              <p className="font-display italic text-h3 text-lg-noir mb-xl">
                 &ldquo;{BUSINESS.tagline}&rdquo;
               </p>
 
-              <div className="inline-flex items-center gap-xs border border-lg-graphite px-md py-xs rounded-lg-sm mb-xl">
-                <span className="lg-cinzel text-micro text-lg-pearl-dim">
+              <div className="inline-flex items-center gap-xs border border-lg-bordeaux/30 px-md py-xs rounded-lg-sm mb-xl">
+                <span className="lg-cinzel text-micro text-lg-graphite">
                   Desde {BUSINESS.foundedYear} &middot; {BUSINESS.address.city}/{BUSINESS.address.state}
                 </span>
               </div>

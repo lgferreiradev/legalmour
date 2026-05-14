@@ -42,10 +42,10 @@ export default function TerapiaCapilarPage() {
         ]}
       />
 
-      <section className="lg-section bg-lg-onyx">
+      <section className="lg-section-light">
         <Container>
           <div className="max-w-3xl mx-auto">
-            <div className="font-body text-body-lg text-lg-pearl-dim leading-relaxed space-y-xl">
+            <div className="font-body text-body-lg text-lg-graphite leading-relaxed space-y-xl">
               <p>
                 Queda de cabelo conta uma história. Pode ser hormonal, nutricional, inflamatória ou mecânica.
                 Cada fio que cai carrega uma causa — e essa causa precisa de nome antes de receber tratamento.
@@ -60,7 +60,7 @@ export default function TerapiaCapilarPage() {
                 impressões vagas em dados objetivos. A cliente vê o que acontece na raiz — literalmente.
               </p>
 
-              <h2 className="font-display italic text-h3 text-lg-pearl">
+              <h2 className="font-display italic text-h3 text-lg-noir">
                 Microagulhamento capilar
               </h2>
 
@@ -81,7 +81,7 @@ export default function TerapiaCapilarPage() {
                 selecionada de acordo com o diagnóstico inicial.
               </p>
 
-              <h2 className="font-display italic text-h3 text-lg-pearl">
+              <h2 className="font-display italic text-h3 text-lg-noir">
                 Fototerapia e LED capilar
               </h2>
 
@@ -94,7 +94,7 @@ export default function TerapiaCapilarPage() {
                 limpeza do couro cabeludo, em sessões de vinte a trinta minutos.
               </p>
 
-              <h2 className="font-display italic text-h3 text-lg-pearl">
+              <h2 className="font-display italic text-h3 text-lg-noir">
                 Tratamento de queda e afinamento
               </h2>
 

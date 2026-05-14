@@ -42,10 +42,10 @@ export default function ProgressivaPage() {
         ]}
       />
 
-      <section className="lg-section bg-lg-onyx">
+      <section className="lg-section-light">
         <Container>
           <div className="max-w-3xl mx-auto">
-            <div className="font-body text-body-lg text-lg-pearl-dim leading-relaxed space-y-xl">
+            <div className="font-body text-body-lg text-lg-graphite leading-relaxed space-y-xl">
               <p>
                 A progressiva tem má fama por um motivo concreto: durante anos, o mercado usou formol
                 em concentrações ilegais para alisar cabelos. O resultado era liso imediato e dano
@@ -63,7 +63,7 @@ export default function ProgressivaPage() {
                 a elasticidade natural do cabelo.
               </p>
 
-              <h2 className="font-display italic text-h3 text-lg-pearl">
+              <h2 className="font-display italic text-h3 text-lg-noir">
                 Diagnóstico antes da aplicação
               </h2>
 
@@ -82,7 +82,7 @@ export default function ProgressivaPage() {
                 um cabelo debilitado gera resultado inverso: mais dano, mais porosidade, mais frizz.
               </p>
 
-              <h2 className="font-display italic text-h3 text-lg-pearl">
+              <h2 className="font-display italic text-h3 text-lg-noir">
                 O processo de aplicação
               </h2>
 
@@ -109,7 +109,7 @@ export default function ProgressivaPage() {
                 evitar pontos de superaquecimento.
               </p>
 
-              <h2 className="font-display italic text-h3 text-lg-pearl">
+              <h2 className="font-display italic text-h3 text-lg-noir">
                 Manutenção e durabilidade
               </h2>
 

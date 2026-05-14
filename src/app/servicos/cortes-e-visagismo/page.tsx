@@ -42,10 +42,10 @@ export default function CortesVisagismoPage() {
         ]}
       />
 
-      <section className="lg-section bg-lg-onyx">
+      <section className="lg-section-light">
         <Container>
           <div className="max-w-3xl mx-auto">
-            <div className="font-body text-body-lg text-lg-pearl-dim leading-relaxed space-y-xl">
+            <div className="font-body text-body-lg text-lg-graphite leading-relaxed space-y-xl">
               <p>
                 Um corte de cabelo resolve um problema de proporção. O rosto tem formato, volume,
                 linhas dominantes — e o cabelo é a moldura que pode equilibrar ou acentuar cada uma
@@ -63,7 +63,7 @@ export default function CortesVisagismoPage() {
                 replicáveis.
               </p>
 
-              <h2 className="font-display italic text-h3 text-lg-pearl">
+              <h2 className="font-display italic text-h3 text-lg-noir">
                 Leitura além do rosto
               </h2>
 
@@ -82,7 +82,7 @@ export default function CortesVisagismoPage() {
                 entrega um corte que funciona no salão e frustra em casa.
               </p>
 
-              <h2 className="font-display italic text-h3 text-lg-pearl">
+              <h2 className="font-display italic text-h3 text-lg-noir">
                 Estilo de vida como critério
               </h2>
 
@@ -101,7 +101,7 @@ export default function CortesVisagismoPage() {
                 real, com os recursos que a pessoa tem em casa.
               </p>
 
-              <h2 className="font-display italic text-h3 text-lg-pearl">
+              <h2 className="font-display italic text-h3 text-lg-noir">
                 Técnicas de corte
               </h2>
 
