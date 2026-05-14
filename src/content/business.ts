@@ -60,8 +60,14 @@ export const BUSINESS = {
   cnpj: "[SUBSTITUIR: CNPJ]",
 
   openingHours: {
-    display: "[SUBSTITUIR: horário de funcionamento]",
-    structured: [] as Array<{
+    display: "Ter a Sáb: 08:00–20:00 · Dom e Seg: Fechado",
+    structured: [
+      {
+        dayOfWeek: ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        opens: "08:00",
+        closes: "20:00",
+      },
+    ] as Array<{
       dayOfWeek: string[];
       opens: string;
       closes: string;
