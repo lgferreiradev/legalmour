@@ -31,7 +31,7 @@ const LINKS = [
   {
     label: "Nosso Site",
     description: "Conheça todos os nossos serviços",
-    href: BUSINESS.url,
+    href: "https://leglamour.site",
     icon: Globe,
   },
 ] as const;
