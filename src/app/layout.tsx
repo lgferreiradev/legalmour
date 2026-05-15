@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Inter, Cinzel } from "next/font/google";
-import { Header, Footer, PageTransition, LenisProvider } from "@/components/layout";
-import { WhatsAppFloating } from "@/components/widgets";
+import { PageTransition, LenisProvider } from "@/components/layout";
 import { JsonLd } from "@/components/seo";
 import { buildHairSalonSchema } from "@/lib/schema";
 import { BUSINESS } from "@/content/business";
@@ -97,12 +96,7 @@ export default function RootLayout({
       <body className="antialiased">
         <LenisProvider>
           <PageTransition />
-          <Header />
-          <main id="main-content">
-            {children}
-          </main>
-          <Footer />
-          <WhatsAppFloating />
+          {children}
         </LenisProvider>
       </body>
     </html>
